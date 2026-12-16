@@ -38,9 +38,6 @@ Theme=Kader42
 [kcminputrc][Mouse]
 cursorTheme=breeze_cursors
 
-[Wallpaper]
-defaultWallpaperTheme=Kader42-Wallpapers
-
 [plasmarc][Theme]
 name=Dream-Color-Plasma
 

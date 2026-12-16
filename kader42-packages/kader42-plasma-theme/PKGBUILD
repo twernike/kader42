@@ -1,7 +1,7 @@
 # Maintainer: Thomas Wernike <support@kader42.de>
 pkgname=kader42-plasma-theme
 pkgver=1.0.6
-pkgrel=5
+pkgrel=7
 pkgdesc="The specific Kader42 Plasma Theme"
 arch=('any')
 depends=('kader42-wallpapers')
