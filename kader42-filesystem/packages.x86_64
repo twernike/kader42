@@ -65,6 +65,7 @@ pyside6
 kdesu
 htop
 btop
+words
 
 #######################################################
 # Needed packages for convertible
