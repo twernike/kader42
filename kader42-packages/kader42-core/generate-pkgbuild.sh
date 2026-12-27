@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Configuration
 PKGNAME="kader42-core"
-PKGVER="2.0.0"
+PKGVER="3.0.0"
 PKGREL="6"
 PKGDESC="Core configurations, tools and systemd units for Kader42"
 MAINTAINER="Thomas Wernike <support@kader42.de>"

@@ -1,6 +1,6 @@
 # Maintainer: Thomas Wernike <support@kader42.de>
 pkgname=kader42-core
-pkgver=2.0.0
+pkgver=3.0.0
 pkgrel=6
 pkgdesc="Core configurations, tools and systemd units for Kader42"
 arch=('any')
@@ -43,7 +43,7 @@ package() {
     install -Dm644 "${startdir}/etc/udev/rules/91-kader42-usb-audio-powersave.rules" "${pkgdir}/etc/udev/rules/91-kader42-usb-audio-powersave.rules"
     install -Dm644 "${startdir}/etc/udev/rules/91-kader42-usb-lan-powersave.rules" "${pkgdir}/etc/udev/rules/91-kader42-usb-lan-powersave.rules"
     install -Dm644 "${startdir}/etc/wireplumber/wireplumber.conf.d/50-usb-audio-no-suspend.conf" "${pkgdir}/etc/wireplumber/wireplumber.conf.d/50-usb-audio-no-suspend.conf"
-    install -Dm755 "${startdir}/etc/xdg/autostart/kader42-hello.desktop" "${pkgdir}/etc/xdg/autostart/kader42-hello.desktop"
+    install -Dm644 "${startdir}/etc/xdg/autostart/kader42-hello.desktop" "${pkgdir}/etc/xdg/autostart/kader42-hello.desktop"
     install -Dm755 "${startdir}/etc/xdg/kdeglobals" "${pkgdir}/etc/xdg/kdeglobals"
     install -Dm755 "${startdir}/etc/xdg/kickerrc" "${pkgdir}/etc/xdg/kickerrc"
     install -Dm755 "${startdir}/etc/xdg/konsolerc" "${pkgdir}/etc/xdg/konsolerc"
@@ -57,6 +57,7 @@ package() {
     install -Dm755 "${startdir}/usr/bin/kader42-audio-guard-settings" "${pkgdir}/usr/bin/kader42-audio-guard-settings"
     install -Dm755 "${startdir}/usr/bin/kader42-discover-sync" "${pkgdir}/usr/bin/kader42-discover-sync"
     install -Dm755 "${startdir}/usr/bin/kader42-hello" "${pkgdir}/usr/bin/kader42-hello"
+    install -Dm755 "${startdir}/usr/bin/kader42-tablet-diagnose" "${pkgdir}/usr/bin/kader42-tablet-diagnose"
     install -Dm755 "${startdir}/usr/bin/kader-install.sh" "${pkgdir}/usr/bin/kader-install.sh"
     install -Dm755 "${startdir}/usr/bin/mount-samba" "${pkgdir}/usr/bin/mount-samba"
     install -Dm755 "${startdir}/usr/lib/qt6/plugins/plasma/kcms/systemsettings/kcm_kader42_audioguard.so" "${pkgdir}/usr/lib/qt6/plugins/plasma/kcms/systemsettings/kcm_kader42_audioguard.so"
@@ -69,12 +70,16 @@ package() {
     install -Dm755 "${startdir}/usr/lib/vconsole.conf" "${pkgdir}/usr/lib/vconsole.conf"
     install -Dm644 "${startdir}/usr/share/applications/kader42-audio-guard.desktop" "${pkgdir}/usr/share/applications/kader42-audio-guard.desktop"
     install -Dm644 "${startdir}/usr/share/applications/kader42-audio-guard-settings.desktop" "${pkgdir}/usr/share/applications/kader42-audio-guard-settings.desktop"
+    install -Dm644 "${startdir}/usr/share/applications/kader42-hello.desktop" "${pkgdir}/usr/share/applications/kader42-hello.desktop"
+    install -Dm644 "${startdir}/usr/share/kader42/device-profiles/providers.toml" "${pkgdir}/usr/share/kader42/device-profiles/providers.toml"
     install -Dm644 "${startdir}/usr/share/knotifications6/kader42-audio-guard.notifyrc" "${pkgdir}/usr/share/knotifications6/kader42-audio-guard.notifyrc"
     install -Dm644 "${startdir}/usr/share/konsole/kader42-2.colorscheme" "${pkgdir}/usr/share/konsole/kader42-2.colorscheme"
     install -Dm644 "${startdir}/usr/share/konsole/Kader42-2.profile" "${pkgdir}/usr/share/konsole/Kader42-2.profile"
     install -Dm644 "${startdir}/usr/share/pixmaps/mello.svg" "${pkgdir}/usr/share/pixmaps/mello.svg"
     install -Dm644 "${startdir}/usr/share/pixmaps/mello_with_tablet.png" "${pkgdir}/usr/share/pixmaps/mello_with_tablet.png"
     install -Dm644 "${startdir}/usr/share/sddm/themes/kader42/login-screen.png" "${pkgdir}/usr/share/sddm/themes/kader42/login-screen.png"
+    install -Dm644 "${startdir}/usr/share/sddm/themes/kader42/Main.qml" "${pkgdir}/usr/share/sddm/themes/kader42/Main.qml"
+    install -Dm644 "${startdir}/usr/share/sddm/themes/kader42/metadata.desktop" "${pkgdir}/usr/share/sddm/themes/kader42/metadata.desktop"
     install -Dm644 "${startdir}/usr/share/sddm/themes/kader42/theme.conf.user" "${pkgdir}/usr/share/sddm/themes/kader42/theme.conf.user"
 
     # Spezielle Services & KConf-Symlinks
