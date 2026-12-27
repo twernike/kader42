@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=Kader42
+Description=Kader42 Neon Theme for SDDM (Qt6)
+Author=Thomas Wernike
+Version=1.0
+Website=https://kader42.de
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+Theme-Id=kader42
+Theme-API=2.0
+QtVersion=6
